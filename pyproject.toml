@@ -1,0 +1,10 @@
+[project]
+name = 'corpus-near-deduper'
+version = '0.1.0'
+description = 'Find near-duplicate paragraphs in text corpora.'
+requires-python = '>=3.10'
+authors = [{ name = 'Cole Dawson' }]
+dependencies = []
+
+[project.scripts]
+corpusdedupe = 'corpusdedupe.cli:main'
